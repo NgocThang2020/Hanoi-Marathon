@@ -1,0 +1,91 @@
+.jumbotron {
+  margin: 15px 30px 0px 30px;
+  border-radius: 10px;
+  background: linear-gradient(rgba(0, 0, 250, 0.25), rgba(125, 250, 250, 0.45)),
+    url("./image/1.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white !important;
+  height: 340px;
+}
+.card {
+  width: 190px;
+  height: 254px;
+  background: black;
+  color: white;
+  transition: all 0.4s;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.705);
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.card:hover {
+  border-radius: 15px;
+  cursor: pointer;
+  transform: scale(1.2);
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.705);
+  background: white;
+  color: black;
+}
+.first-content {
+  height: 100%;
+  width: 100%;
+  transition: all 0.4s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.card:hover .first-content {
+  height: 0px;
+  opacity: 0;
+}
+
+.second-content {
+  height: 0%;
+  width: 100%;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  transition: all 0.4s;
+  font-size: 0px;
+  text-align: center;
+  transform: rotate(90deg) scale(-1);
+}
+
+.card:hover .second-content {
+  opacity: 1;
+  height: 100%;
+  font-size: 1.8rem;
+  transform: rotate(0deg);
+}
+
+.table.table-bordered {
+  border: 2px bold black;
+  border-collapse: collapse;
+  width: 100%;
+  margin: 15px 0px 0px 0px;
+}
+
+.entry-card {
+  width: 320px;
+  border-radius: 15px;
+}
+
+.entry-card .card-body {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.entry-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0d6efd;
+  letter-spacing: 4px;
+}
